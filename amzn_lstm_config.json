@@ -1,0 +1,21 @@
+{
+  "ticker": "AMZN",
+  "date_range": [
+    "2015-01-26",
+    "2024-01-25"
+  ],
+  "look_back": 60,
+  "train_split": 0.8,
+  "batch_size": 32,
+  "hidden_size": 128,
+  "num_layers": 2,
+  "dropout": 0.2,
+  "epochs_trained": 16,
+  "best_val_loss": 0.01330905,
+  "metrics": {
+    "RMSE": 19.7707,
+    "MAE": 17.027,
+    "MAPE": 14.5381,
+    "R2": -0.006
+  }
+}
